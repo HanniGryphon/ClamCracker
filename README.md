@@ -1,6 +1,6 @@
 # ClamCracker
 
-**Never let a clam sit unopened in your bags again.** ClamCracker automatically cracks open every clam you loot — Thick-shelled, Big-mouth, Small Barnacled, Soft-shelled, Darkwater and more — and hands you the pearls, meats, and goodies inside.
+**Never let a clam sit unopened in your bags again.** ClamCracker automatically cracks open every clam you loot —> Thick-shelled, Big-mouth, Small Barnacled, Soft-shelled, Darkwater and more —> and hands you the pearls, meats, and goodies inside.
 
 ## Features
 
