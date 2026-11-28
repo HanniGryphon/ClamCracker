@@ -27,6 +27,8 @@ Giant Clam · Small Barnacled Clam · Thick-shelled Clam · Big-mouth Clam · So
 
 Missing a clam? Leave a comment with the item name and it'll be added.
 
+Source code and issue tracker: [github.com/LottesofCode/ClamCracker](https://github.com/LottesofCode/ClamCracker)
+
 ## Installation
 
 1. Extract the ZIP.
