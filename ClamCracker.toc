@@ -1,0 +1,8 @@
+## Interface: 16001
+## Title: ClamCracker
+## Notes: Automatically opens clams in your bags. Type /clamcracker or /cc for options.
+## Author: HanniGryphon
+## Version: 1.0.0
+## SavedVariables: ClamCrackerDB
+
+ClamCracker.lua
